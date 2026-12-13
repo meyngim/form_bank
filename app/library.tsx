@@ -198,7 +198,7 @@ function AssetDetails({ asset, onClose }: { asset: Asset; onClose: () => void })
   );
 }
 
-export default function Library() {
+export default function Library({ readOnly = false }: { readOnly?: boolean }) {
   const [assets, setAssets] = useState<Asset[]>([]);
   const [loading, setLoading] = useState(true);
   const [attempt, setAttempt] = useState(0);
@@ -260,9 +260,13 @@ export default function Library() {
         <div className="shell topbar-inner">
           <Link className="brand" href="/"><span className="brand-icon"><Box size={19} strokeWidth={2.2} /></span>Formbank<span className="brand-period">.</span></Link>
           <nav className="top-actions" aria-label="Library tools">
-            <button className="button guide-button" aria-label="Agent guide" onClick={() => setPanel("guide")}><CodeXml size={17} /><span>Agent guide</span></button>
+            {!readOnly && (
+              <button className="button guide-button" aria-label="Agent guide" onClick={() => setPanel("guide")}><CodeXml size={17} /><span>Agent guide</span></button>
+            )}
             <button className="icon-button theme-button" aria-label="Switch color theme" title="Switch color theme" onClick={toggleTheme}><Moon size={18} className="moon" /><Sun size={18} className="sun" /></button>
-            <button className="button primary header-upload" onClick={openUpload}><Plus size={18} /><span>Upload asset</span></button>
+            {!readOnly && (
+              <button className="button primary header-upload" onClick={openUpload}><Plus size={18} /><span>Upload asset</span></button>
+            )}
           </nav>
         </div>
       </header>
@@ -297,8 +301,8 @@ export default function Library() {
             <div className="empty" aria-live="polite">
               <div className="empty-icon">{filtered && !loadError ? <Search size={27} strokeWidth={1.5} /> : <PackageOpen size={30} strokeWidth={1.5} />}</div>
               <h3>{loading ? "Loading your library" : loadError ? "Couldn’t load the collection" : filtered ? "No matching assets" : "Your collection is empty"}</h3>
-              {!loading && <p>{loadError ? "Try connecting to the local library again." : filtered ? "Try a different search or clear your filters." : "Upload a GLB to preview it here. You can include Blender source files and extras in the same package."}</p>}
-              {!loading && (loadError ? <button className="button secondary" onClick={() => { setLoading(true); setLoadError(false); setAttempt((current) => current + 1); }}>Retry</button> : filtered ? <button className="button secondary" onClick={clearFilters}>Clear filters</button> : <button className="button primary" onClick={openUpload}><Plus size={17} /> Upload first asset</button>)}
+              {!loading && <p>{loadError ? "Try connecting to the local library again." : filtered ? "Try a different search or clear your filters." : readOnly ? "No assets have been published yet." : "Upload a GLB to preview it here. You can include Blender source files and extras in the same package."}</p>}
+              {!loading && (loadError ? <button className="button secondary" onClick={() => { setLoading(true); setLoadError(false); setAttempt((current) => current + 1); }}>Retry</button> : filtered ? <button className="button secondary" onClick={clearFilters}>Clear filters</button> : !readOnly && <button className="button primary" onClick={openUpload}><Plus size={17} /> Upload first asset</button>)}
             </div>
           ) : (
             <div className="asset-grid">
@@ -331,11 +335,11 @@ export default function Library() {
           <p className="sr-only" role="status">{notice}</p>
         </section>
 
-        <footer className="footer"><span><i /> Stored on this computer</span><button onClick={() => setPanel("guide")}>Agent publishing guide <ArrowRight size={14} /></button></footer>
+        <footer className="footer"><span><i /> {readOnly ? "Hosted on Vercel" : "Stored on this computer"}</span>{!readOnly && <button onClick={() => setPanel("guide")}>Agent publishing guide <ArrowRight size={14} /></button>}</footer>
       </main>
 
-      {panel === "upload" && <Modal title="Upload an asset" onClose={close}><UploadForm onSave={saved} onClose={close} /></Modal>}
-      {panel === "guide" && <Modal title="Agent publishing guide" onClose={close}><AgentGuide /></Modal>}
+      {!readOnly && panel === "upload" && <Modal title="Upload an asset" onClose={close}><UploadForm onSave={saved} onClose={close} /></Modal>}
+      {!readOnly && panel === "guide" && <Modal title="Agent publishing guide" onClose={close}><AgentGuide /></Modal>}
       {panel && typeof panel === "object" && <AssetDetails asset={panel} onClose={close} />}
     </>
   );

@@ -2,12 +2,44 @@ import { randomUUID } from "node:crypto";
 import { link, mkdir, readFile, readdir, rename, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { strToU8, zipSync } from "fflate";
+import publishedCatalogRaw from "@/data/catalog.json";
 import { categories, uploadLimit, type Asset } from "./catalog";
 
 const root = process.env.ASSET_LIBRARY_DIR || path.join(process.cwd(), ".asset-library");
 export const isId = (value: string) => /^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/.test(value);
 
 export const isOutfitId = (value: string) => /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(value) && value.length <= 40;
+
+export const isReadOnly = () => process.env.VERCEL === "1";
+
+function normalizeFileEntry(value: unknown): string | undefined {
+  if (typeof value === "string") return value || undefined;
+  if (value && typeof value === "object" && "filename" in value && typeof value.filename === "string") {
+    return value.filename || undefined;
+  }
+  return undefined;
+}
+
+function normalizeAsset(raw: Asset): Asset {
+  const files = raw.files ?? { model: "model.glb" };
+  return {
+    ...raw,
+    files: {
+      model: normalizeFileEntry(files.model) ?? "model.glb",
+      blend: normalizeFileEntry(files.blend),
+      extras: normalizeFileEntry(files.extras),
+      cover: normalizeFileEntry(files.cover),
+    },
+  };
+}
+
+export function listPublishedAssets(): Asset[] {
+  return (publishedCatalogRaw as Asset[]).map(normalizeAsset);
+}
+
+export function findPublishedAsset(id: string): Asset | null {
+  return listPublishedAssets().find((asset) => asset.id === id) ?? null;
+}
 
 export class UploadError extends Error {
   constructor(message: string, public status = 400) {
@@ -17,19 +49,52 @@ export class UploadError extends Error {
 
 export async function readAsset(id: string): Promise<Asset | null> {
   if (!isId(id)) return null;
+  if (isReadOnly()) return findPublishedAsset(id);
   try {
-    return JSON.parse(await readFile(/*turbopackIgnore: true*/ path.join(/*turbopackIgnore: true*/ root, id, "asset.json"), "utf8"));
+    const raw = JSON.parse(await readFile(/*turbopackIgnore: true*/ path.join(/*turbopackIgnore: true*/ root, id, "asset.json"), "utf8")) as Asset;
+    return normalizeAsset(raw);
   } catch (error) {
-    if ((error as NodeJS.ErrnoException).code === "ENOENT") return null;
+    const code = (error as NodeJS.ErrnoException).code;
+    if (code === "ENOENT" || code === "EROFS" || code === "EACCES") {
+      return findPublishedAsset(id);
+    }
     throw error;
   }
 }
 
 export async function listAssets() {
-  await mkdir(root, { recursive: true });
-  const entries = await readdir(/*turbopackIgnore: true*/ root, { withFileTypes: true });
-  const assets = await Promise.all(entries.filter((entry) => entry.isDirectory() && isId(entry.name)).map((entry) => readAsset(entry.name)));
-  return assets.filter((asset) => asset !== null).sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
+  const map = new Map<string, Asset>();
+  for (const asset of listPublishedAssets()) {
+    map.set(asset.id, asset);
+  }
+  if (!isReadOnly()) {
+    try {
+      const entries = await readdir(/*turbopackIgnore: true*/ root, { withFileTypes: true });
+      const localAssets = await Promise.all(
+        entries
+          .filter((entry) => entry.isDirectory() && isId(entry.name))
+          .map(async (entry) => {
+            try {
+              const raw = JSON.parse(
+                await readFile(/*turbopackIgnore: true*/ path.join(/*turbopackIgnore: true*/ root, entry.name, "asset.json"), "utf8"),
+              ) as Asset;
+              return normalizeAsset(raw);
+            } catch (error) {
+              const code = (error as NodeJS.ErrnoException).code;
+              if (code === "ENOENT" || code === "EROFS" || code === "EACCES") return null;
+              throw error;
+            }
+          }),
+      );
+      for (const asset of localAssets) {
+        if (asset) map.set(asset.id, asset);
+      }
+    } catch (error) {
+      const code = (error as NodeJS.ErrnoException).code;
+      if (code !== "ENOENT" && code !== "EROFS" && code !== "EACCES") throw error;
+    }
+  }
+  return [...map.values()].sort((a, b) => b.updatedAt.localeCompare(a.updatedAt));
 }
 
 function readText(form: FormData, field: string, max: number) {
@@ -142,6 +207,10 @@ async function writePackage(directory: string, asset: Asset, model: File, blend?
 }
 
 export async function saveAsset(form: FormData) {
+  if (isReadOnly()) {
+    throw new UploadError("Uploads are disabled on this read-only deployment. Upload locally and run npm run blob:sync.", 403);
+  }
+  await mkdir(root, { recursive: true });
   const id = readText(form, "id", 36);
   const previous = id ? await readAsset(id) : null;
   if (id && !previous) throw new UploadError("Asset ID was not found.", 404);

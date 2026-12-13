@@ -1,4 +1,5 @@
-import { isId, isOutfitId, readAsset, readAssetFile } from "@/lib/storage";
+import { assetSlug } from "@/lib/catalog";
+import { isId, isOutfitId, isReadOnly, readAsset, readAssetFile } from "@/lib/storage";
 
 export async function GET(request: Request, { params }: { params: Promise<{ id: string; kind: string }> }) {
   const { id, kind } = await params;
@@ -11,8 +12,19 @@ export async function GET(request: Request, { params }: { params: Promise<{ id: 
     return new Response(null, { status: 404 });
   }
   const asset = await readAsset(id);
-  const file = asset && await readAssetFile(asset, kind, revision, outfit);
-  if (!file) return new Response(null, { status: 404 });
+  if (!asset) return new Response(null, { status: 404 });
+
+  const file = !isReadOnly() ? await readAssetFile(asset, kind, revision, outfit) : null;
+  if (!file) {
+    const remoteUrl = kind === "cover"
+      ? asset.urls?.cover
+      : outfit
+        ? asset.urls?.outfits?.[outfit]?.[kind]
+        : asset.urls?.[kind];
+    if (remoteUrl) return Response.redirect(remoteUrl, 307);
+    return new Response(null, { status: 404 });
+  }
+
   const headers = new Headers({
     "Content-Type": file.type,
     "Content-Length": String(file.data.length),
@@ -20,7 +32,7 @@ export async function GET(request: Request, { params }: { params: Promise<{ id: 
     "Cache-Control": revision ? "private, max-age=31536000, immutable" : "no-store",
   });
   if (kind === "install") {
-    const slug = asset.name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "3d-asset";
+    const slug = assetSlug(asset.name);
     headers.set("Content-Disposition", `attachment; filename="${slug}${outfit ? `-${outfit}` : ""}.zip"`);
   }
   return new Response(new Uint8Array(file.data), { headers });

@@ -1,0 +1,504 @@
+[
+  {
+    "id": "ffd7a852-b3f2-459b-a344-c3e0712674cd",
+    "revision": "fccf7568-1f86-45f5-94a0-7a5a229b1c5c",
+    "name": "PPI — Airport Ground Crew",
+    "category": "Character",
+    "description": "Swept waves, bound high-visibility vest with reflective bands, orange ear defenders and work boots. Long stride and a quick run. CMU takes 35_01 and 35_19. Use 1.20 m/s for Walk and 3.09 m/s for Run. Preview Walk, Run or Carry case in place. The Blender file includes 15 editable actions, a 50-bone rig and individually keyed fingers. Motion adapted from the CMU Graphics Lab Motion Capture Database. Open eyelids with pupil-free eyes.",
+    "tags": [
+      "ppi",
+      "documentary",
+      "rigged",
+      "animated",
+      "uniform",
+      "faceless",
+      "mocap"
+    ],
+    "createdAt": "2026-12-13T04:41:21.242Z",
+    "updatedAt": "2026-12-13T06:11:17.374Z",
+    "files": {
+      "model": "Ground.glb",
+      "blend": "Ground.blend",
+      "cover": "Ground.png"
+    },
+    "urls": {
+      "model": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/ffd7a852-b3f2-459b-a344-c3e0712674cd/fccf7568-1f86-45f5-94a0-7a5a229b1c5c/ppi-airport-ground-crew.glb",
+      "install": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/ffd7a852-b3f2-459b-a344-c3e0712674cd/fccf7568-1f86-45f5-94a0-7a5a229b1c5c/ppi-airport-ground-crew.zip?download=1",
+      "cover": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/ffd7a852-b3f2-459b-a344-c3e0712674cd/fccf7568-1f86-45f5-94a0-7a5a229b1c5c/cover.png"
+    }
+  },
+  {
+    "id": "fc5f0a09-36d9-4745-b266-2699eaa8577d",
+    "revision": "3f7018a7-42b6-4f47-bd24-a94e874d2d4a",
+    "name": "PPI — Building Security",
+    "category": "Character",
+    "description": "Close-cropped hair, broad silhouette, ribbed navy jacket with zipper, shoulder radio, shield patch and cargo trousers. Measured patrol walk and a steady jog. CMU takes 16_16 and 16_35. Use 0.97 m/s for Walk and 2.64 m/s for Run. Preview Walk, Run or Carry case in place. The Blender file includes 15 editable actions, a 50-bone rig and individually keyed fingers. Motion adapted from the CMU Graphics Lab Motion Capture Database. Open eyelids with pupil-free eyes.",
+    "tags": [
+      "ppi",
+      "documentary",
+      "rigged",
+      "animated",
+      "uniform",
+      "faceless",
+      "mocap"
+    ],
+    "createdAt": "2026-12-13T04:41:21.323Z",
+    "updatedAt": "2026-12-13T06:11:17.246Z",
+    "files": {
+      "model": "Security.glb",
+      "blend": "Security.blend",
+      "cover": "Security.png"
+    },
+    "urls": {
+      "model": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/fc5f0a09-36d9-4745-b266-2699eaa8577d/3f7018a7-42b6-4f47-bd24-a94e874d2d4a/ppi-building-security.glb",
+      "install": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/fc5f0a09-36d9-4745-b266-2699eaa8577d/3f7018a7-42b6-4f47-bd24-a94e874d2d4a/ppi-building-security.zip?download=1",
+      "cover": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/fc5f0a09-36d9-4745-b266-2699eaa8577d/3f7018a7-42b6-4f47-bd24-a94e874d2d4a/cover.png"
+    }
+  },
+  {
+    "id": "adda86e1-77b7-4a36-b225-1c06be749b54",
+    "revision": "f7a0ddee-b9c9-4bdb-9d66-ddac484f3688",
+    "name": "PPI — Office Staff",
+    "category": "Character",
+    "description": "Side-parted bob, teal blouse with back yoke, ID lanyard, tailored trousers and horsebit loafers. Compact walk and a light run. CMU takes 02_01 and 02_03. Use 1.09 m/s for Walk and 2.46 m/s for Run. Preview Walk, Run or Carry case in place. The Blender file includes 15 editable actions, a 50-bone rig and individually keyed fingers. Motion adapted from the CMU Graphics Lab Motion Capture Database. Open eyelids with pupil-free eyes.",
+    "tags": [
+      "ppi",
+      "documentary",
+      "rigged",
+      "animated",
+      "uniform",
+      "faceless",
+      "mocap"
+    ],
+    "createdAt": "2026-12-13T04:41:21.460Z",
+    "updatedAt": "2026-12-13T06:11:17.107Z",
+    "files": {
+      "model": "Office.glb",
+      "blend": "Office.blend",
+      "cover": "Office.png"
+    },
+    "urls": {
+      "model": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/adda86e1-77b7-4a36-b225-1c06be749b54/f7a0ddee-b9c9-4bdb-9d66-ddac484f3688/ppi-office-staff.glb",
+      "install": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/adda86e1-77b7-4a36-b225-1c06be749b54/f7a0ddee-b9c9-4bdb-9d66-ddac484f3688/ppi-office-staff.zip?download=1",
+      "cover": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/adda86e1-77b7-4a36-b225-1c06be749b54/f7a0ddee-b9c9-4bdb-9d66-ddac484f3688/cover.png"
+    }
+  },
+  {
+    "id": "008f34c7-a233-4341-b2df-9fb7663cd3cb",
+    "revision": "abafa2b5-f903-4a5f-8bb4-21edcec449a0",
+    "name": "PPI Downtown",
+    "category": "Environment",
+    "description": "Play the 30-second flight from the airport and river to an occupied office. Select Tower to jump to the fly-in, or explore the aircraft and ferry with Airport and River. Switch to Night for the illuminated skyline.",
+    "tags": [
+      "city",
+      "downtown",
+      "airport",
+      "river",
+      "documentary",
+      "animated",
+      "day-night",
+      "remotion"
+    ],
+    "createdAt": "2026-12-13T02:59:05.813Z",
+    "updatedAt": "2026-12-13T03:08:20.293Z",
+    "files": {
+      "model": "PPI-Downtown.glb",
+      "blend": "PPI Downtown.blend",
+      "extras": "PPI-Downtown-Project.zip",
+      "cover": "ppi-cover.png"
+    },
+    "urls": {
+      "model": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/008f34c7-a233-4341-b2df-9fb7663cd3cb/abafa2b5-f903-4a5f-8bb4-21edcec449a0/ppi-downtown.glb",
+      "install": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/008f34c7-a233-4341-b2df-9fb7663cd3cb/abafa2b5-f903-4a5f-8bb4-21edcec449a0/ppi-downtown.zip?download=1",
+      "cover": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/008f34c7-a233-4341-b2df-9fb7663cd3cb/abafa2b5-f903-4a5f-8bb4-21edcec449a0/cover.png"
+    }
+  },
+  {
+    "id": "eed8f0db-56dd-4f8f-9540-a108193c0c91",
+    "revision": "ec13e0c8-40fd-490e-a559-8aefd8efe2e5",
+    "name": "Phnom Penh Street — Ride-Hailing Economy",
+    "category": "Environment",
+    "description": "Track down a Phnom Penh street from a Bai Srob cart, iced-coffee stall, tuk-tuk repair shop, and Cellcard store to Canadia Bank & Canadia Tower. Play the 24-second sequence, scrub the timeline, or switch between Chase, Curbside, Overview, Day, and Night.",
+    "tags": [
+      "cambodia",
+      "phnom-penh",
+      "street",
+      "tuk-tuk",
+      "animated",
+      "cinematic",
+      "canadia-tower",
+      "cellcard",
+      "day-night"
+    ],
+    "createdAt": "2026-12-12T14:54:04.000Z",
+    "updatedAt": "2026-12-12T15:08:19.000Z",
+    "files": {
+      "model": "cambodia_ridehailing_street.glb",
+      "cover": "cover_cambodia_street.png"
+    },
+    "urls": {
+      "model": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/eed8f0db-56dd-4f8f-9540-a108193c0c91/ec13e0c8-40fd-490e-a559-8aefd8efe2e5/phnom-penh-street-ride-hailing-economy.glb",
+      "install": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/eed8f0db-56dd-4f8f-9540-a108193c0c91/ec13e0c8-40fd-490e-a559-8aefd8efe2e5/phnom-penh-street-ride-hailing-economy.zip?download=1",
+      "cover": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/eed8f0db-56dd-4f8f-9540-a108193c0c91/ec13e0c8-40fd-490e-a559-8aefd8efe2e5/cover.png"
+    }
+  },
+  {
+    "id": "f2a1762e-e58e-4aca-b4c9-98e3665fdd44",
+    "revision": "32f5bfc9-ecf4-4f5f-8fa1-8a977162dec6",
+    "name": "Juniper Scout S4",
+    "category": "Prop",
+    "description": "A civilian camera quadcopter with editable teal-and-ivory livery, four independent rotor assemblies, and a two-axis camera gimbal. Preview Parked, Rotor spin, Hover, and Gimbal sweep. The install package includes Blender source and a reusable Remotion component with a studio showcase.",
+    "tags": [
+      "drone",
+      "camera",
+      "vehicle",
+      "animated",
+      "rotors"
+    ],
+    "createdAt": "2026-12-12T14:09:20.657Z",
+    "updatedAt": "2026-12-12T14:09:20.657Z",
+    "files": {
+      "model": "juniper-scout-s4.glb",
+      "blend": "juniper-scout-s4.blend",
+      "extras": "scout-companion.zip",
+      "cover": "scout-cover.png"
+    },
+    "urls": {
+      "model": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/f2a1762e-e58e-4aca-b4c9-98e3665fdd44/32f5bfc9-ecf4-4f5f-8fa1-8a977162dec6/juniper-scout-s4.glb",
+      "install": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/f2a1762e-e58e-4aca-b4c9-98e3665fdd44/32f5bfc9-ecf4-4f5f-8fa1-8a977162dec6/juniper-scout-s4.zip?download=1",
+      "cover": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/f2a1762e-e58e-4aca-b4c9-98e3665fdd44/32f5bfc9-ecf4-4f5f-8fa1-8a977162dec6/cover.png"
+    }
+  },
+  {
+    "id": "a99f1908-80d5-453b-87e5-991a3f49f9b8",
+    "revision": "f66fbe54-bf39-412d-a88b-fc409968ed79",
+    "name": "MCR Coffee — 2-Floor Flagship Cafe",
+    "category": "Environment",
+    "description": "Large 2-floor modern specialty cafe building named MCR Coffee with Day and Night lighting rigs and surrounding tall urban towers. Features an espresso bar with baristas, menu board, and glowing Khmer digital clock (២១:០៥) behind the seller, solo laptop workers and a business discussion table on 1F, an interior staircase up to a 2F co-working loft and front balcony, a roadside security guard wearing «សន្តិសុខ», and an open front street for effortless camera movement.",
+    "tags": [
+      "cafe",
+      "mcr-coffee",
+      "2-floor",
+      "khmer",
+      "night",
+      "day-night",
+      "city",
+      "security",
+      "modular"
+    ],
+    "createdAt": "2026-12-12T13:56:46.764Z",
+    "updatedAt": "2026-12-12T14:08:16.706Z",
+    "files": {
+      "model": "mcr_coffee_cafe.glb",
+      "blend": "mcr_coffee_cafe.blend",
+      "extras": "mcr-coffee-companion.zip",
+      "cover": "cover_mcr_coffee.png"
+    },
+    "urls": {
+      "model": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/a99f1908-80d5-453b-87e5-991a3f49f9b8/f66fbe54-bf39-412d-a88b-fc409968ed79/mcr-coffee-2-floor-flagship-cafe.glb",
+      "install": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/a99f1908-80d5-453b-87e5-991a3f49f9b8/f66fbe54-bf39-412d-a88b-fc409968ed79/mcr-coffee-2-floor-flagship-cafe.zip?download=1",
+      "cover": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/a99f1908-80d5-453b-87e5-991a3f49f9b8/f66fbe54-bf39-412d-a88b-fc409968ed79/cover.png"
+    }
+  },
+  {
+    "id": "2dfc4ae2-25f3-41fc-8fa2-1a333a12398b",
+    "revision": "1f08454b-8d84-45c5-b5e5-22c13a29b62b",
+    "name": "Haru Taxi",
+    "category": "Prop",
+    "description": "A saffron-and-ivory city cab with four editable doors, a modeled cabin, rolling wheels, front steering, and switchable exterior lights. Preview Parked, Door open, Lights on, and Pull away. For the full city shot, open Haru Taxi — Juniper Ride.",
+    "tags": [
+      "taxi",
+      "vehicle",
+      "animated",
+      "doors",
+      "interior"
+    ],
+    "createdAt": "2026-12-12T13:54:16.383Z",
+    "updatedAt": "2026-12-12T13:55:45.129Z",
+    "files": {
+      "model": "haru-taxi.glb",
+      "blend": "haru-taxi.blend",
+      "extras": "haru-taxi-companion.zip",
+      "cover": "cover.png"
+    },
+    "urls": {
+      "model": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/2dfc4ae2-25f3-41fc-8fa2-1a333a12398b/1f08454b-8d84-45c5-b5e5-22c13a29b62b/haru-taxi.glb",
+      "install": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/2dfc4ae2-25f3-41fc-8fa2-1a333a12398b/1f08454b-8d84-45c5-b5e5-22c13a29b62b/haru-taxi.zip?download=1",
+      "cover": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/2dfc4ae2-25f3-41fc-8fa2-1a333a12398b/1f08454b-8d84-45c5-b5e5-22c13a29b62b/cover.png"
+    }
+  },
+  {
+    "id": "383a16a2-4ba1-4101-a463-139d774c0f2c",
+    "revision": "a5f3f1ec-9d35-460d-9c87-b3b885ab1726",
+    "name": "Haru Taxi — Juniper Ride",
+    "category": "Environment",
+    "description": "Follow Haru Taxi from Juniper Coffee to Union Plaza in an 18-second street scene. Switch between Chase and Curbside to watch the taxi pull in and open its rear passenger door. Includes the editable Blender sequence and a ready-to-run Remotion project.",
+    "tags": [
+      "taxi",
+      "city",
+      "cinematic",
+      "animated"
+    ],
+    "createdAt": "2026-12-12T13:54:16.463Z",
+    "updatedAt": "2026-12-12T13:55:44.920Z",
+    "files": {
+      "model": "haru-taxi-juniper-ride.glb",
+      "blend": "haru-taxi-juniper-ride.blend",
+      "extras": "juniper-ride-companion.zip",
+      "cover": "ride-cover.png"
+    },
+    "urls": {
+      "model": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/383a16a2-4ba1-4101-a463-139d774c0f2c/a5f3f1ec-9d35-460d-9c87-b3b885ab1726/haru-taxi-juniper-ride.glb",
+      "install": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/383a16a2-4ba1-4101-a463-139d774c0f2c/a5f3f1ec-9d35-460d-9c87-b3b885ab1726/haru-taxi-juniper-ride.zip?download=1",
+      "cover": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/383a16a2-4ba1-4101-a463-139d774c0f2c/a5f3f1ec-9d35-460d-9c87-b3b885ab1726/cover.png"
+    }
+  },
+  {
+    "id": "7c110d2b-f092-4c46-8aae-5aac1057ada1",
+    "revision": "8f56aff2-361a-4c28-97da-a2b54d1d53fb",
+    "name": "Room 204 — Hotel Cutaway",
+    "category": "Environment",
+    "description": "Modular 3D cutaway of a small hotel guest room and adjacent corridor for investigative documentary graphics. Features independently hideable walls and ceilings, hinge-origin doors, repositionable aged-wood furniture, three documentary cameras, Day and Night lighting rigs, and a 20-second 24 fps demo with a Remotion + R3F companion composition.",
+    "tags": [
+      "hotel",
+      "cutaway",
+      "modular",
+      "documentary",
+      "interior",
+      "day-night",
+      "animated"
+    ],
+    "createdAt": "2026-12-12T13:28:02.404Z",
+    "updatedAt": "2026-12-12T13:33:01.306Z",
+    "files": {
+      "model": "hotel_room_cutaway.glb",
+      "blend": "hotel_room_cutaway.blend",
+      "extras": "hotel-room-companion.zip",
+      "cover": "cover_overhead_daylight.png"
+    },
+    "urls": {
+      "model": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/7c110d2b-f092-4c46-8aae-5aac1057ada1/8f56aff2-361a-4c28-97da-a2b54d1d53fb/room-204-hotel-cutaway.glb",
+      "install": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/7c110d2b-f092-4c46-8aae-5aac1057ada1/8f56aff2-361a-4c28-97da-a2b54d1d53fb/room-204-hotel-cutaway.zip?download=1",
+      "cover": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/7c110d2b-f092-4c46-8aae-5aac1057ada1/8f56aff2-361a-4c28-97da-a2b54d1d53fb/cover.png"
+    }
+  },
+  {
+    "id": "980695df-3d6f-42ee-b92e-458bc95b8824",
+    "revision": "7934e2be-a2b7-4bce-a698-aa72a7d74abb",
+    "name": "Kestrel JC-04",
+    "category": "Prop",
+    "description": "A standalone Juniper Civic helicopter with editable livery, landing skids, and independently animated main and tail rotors. Select Rotor spin to see both rotors in motion. For the full flight and landing, open Juniper Downtown — Rooftop Arrival.",
+    "tags": [
+      "helicopter",
+      "vehicle",
+      "animated",
+      "rotors"
+    ],
+    "createdAt": "2026-12-12T13:23:03.561Z",
+    "updatedAt": "2026-12-12T13:24:49.144Z",
+    "files": {
+      "model": "kestrel-jc04.glb",
+      "blend": "kestrel-jc04.blend",
+      "extras": "kestrel-companion.zip",
+      "cover": "kestrel-cover.png"
+    },
+    "urls": {
+      "model": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/980695df-3d6f-42ee-b92e-458bc95b8824/7934e2be-a2b7-4bce-a698-aa72a7d74abb/kestrel-jc-04.glb",
+      "install": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/980695df-3d6f-42ee-b92e-458bc95b8824/7934e2be-a2b7-4bce-a698-aa72a7d74abb/kestrel-jc-04.zip?download=1",
+      "cover": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/980695df-3d6f-42ee-b92e-458bc95b8824/7934e2be-a2b7-4bce-a698-aa72a7d74abb/cover.png"
+    }
+  },
+  {
+    "id": "9ef78b84-521f-4498-bc89-b3368ef7b155",
+    "revision": "fdf9e764-0868-4259-a677-8c905df778c4",
+    "name": "Juniper Downtown — Rooftop Arrival",
+    "category": "Environment",
+    "description": "Fly the Kestrel JC-04 along the Juniper waterfront and watch it hover and land on Union Plaza. Play the 43-second flight, scrub the timeline, or select Landing for the rooftop approach. Includes both camera tracks, the editable Blender scene, and a Remotion project.",
+    "tags": [
+      "helicopter",
+      "city",
+      "cinematic",
+      "animated",
+      "helipad"
+    ],
+    "createdAt": "2026-12-12T13:23:03.635Z",
+    "updatedAt": "2026-12-12T13:24:48.885Z",
+    "files": {
+      "model": "juniper-rooftop-arrival.glb",
+      "blend": "juniper-rooftop-arrival.blend",
+      "extras": "arrival-companion.zip",
+      "cover": "arrival-cover.png"
+    },
+    "urls": {
+      "model": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/9ef78b84-521f-4498-bc89-b3368ef7b155/fdf9e764-0868-4259-a677-8c905df778c4/juniper-downtown-rooftop-arrival.glb",
+      "install": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/9ef78b84-521f-4498-bc89-b3368ef7b155/fdf9e764-0868-4259-a677-8c905df778c4/juniper-downtown-rooftop-arrival.zip?download=1",
+      "cover": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/9ef78b84-521f-4498-bc89-b3368ef7b155/fdf9e764-0868-4259-a677-8c905df778c4/cover.png"
+    }
+  },
+  {
+    "id": "10c854f1-666c-4b56-915b-d16a16fce5d9",
+    "revision": "d5379d36-b222-43e3-afed-aa13ed830cec",
+    "name": "Juniper Downtown",
+    "category": "Environment",
+    "description": "A 25-block waterfront downtown built around the original Juniper & 8th corner. Explore 95 buildings, a 128-meter skyline, and two rooftop helipads with Overview, Street level, Aerial, Day, and Night controls. Includes an editable Blender scene and a 24-second Remotion flyover with an optional aircraft slot.",
+    "tags": [
+      "city",
+      "skyline",
+      "waterfront",
+      "cinematic",
+      "helipad",
+      "day-night"
+    ],
+    "createdAt": "2026-12-12T13:03:27.924Z",
+    "updatedAt": "2026-12-12T13:06:51.915Z",
+    "files": {
+      "model": "juniper-downtown.glb",
+      "blend": "juniper-downtown.blend",
+      "extras": "downtown-companion.zip",
+      "cover": "day.png"
+    },
+    "urls": {
+      "model": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/10c854f1-666c-4b56-915b-d16a16fce5d9/d5379d36-b222-43e3-afed-aa13ed830cec/juniper-downtown.glb",
+      "install": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/10c854f1-666c-4b56-915b-d16a16fce5d9/d5379d36-b222-43e3-afed-aa13ed830cec/juniper-downtown.zip?download=1",
+      "cover": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/10c854f1-666c-4b56-915b-d16a16fce5d9/d5379d36-b222-43e3-afed-aa13ed830cec/cover.png"
+    }
+  },
+  {
+    "id": "e878e910-9685-4bc3-bcfd-ec39905a441a",
+    "revision": "63f7855f-d81c-47be-a9ac-8bfc8f3bfd4c",
+    "name": "Juniper & 8th",
+    "category": "Environment",
+    "description": "A stylized city corner with a brick café, a modern office, and a furnished sidewalk. Switch between Overview and Street level, then try Day and Night. The package includes an editable Blender scene and a Remotion example with POIPET Insider walking past the storefronts.",
+    "tags": [
+      "city",
+      "street",
+      "modular",
+      "day-night"
+    ],
+    "createdAt": "2026-12-12T12:47:52.074Z",
+    "updatedAt": "2026-12-12T12:49:20.224Z",
+    "files": {
+      "model": "juniper.glb",
+      "blend": "juniper.blend",
+      "extras": "juniper-companion.zip",
+      "cover": "day.png"
+    },
+    "urls": {
+      "model": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/e878e910-9685-4bc3-bcfd-ec39905a441a/63f7855f-d81c-47be-a9ac-8bfc8f3bfd4c/juniper-8th.glb",
+      "install": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/e878e910-9685-4bc3-bcfd-ec39905a441a/63f7855f-d81c-47be-a9ac-8bfc8f3bfd4c/juniper-8th.zip?download=1",
+      "cover": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/e878e910-9685-4bc3-bcfd-ec39905a441a/63f7855f-d81c-47be-a9ac-8bfc8f3bfd4c/cover.png"
+    }
+  },
+  {
+    "id": "d6e32052-99e2-460e-8b5a-4bc827494466",
+    "revision": "bad2d059-8e18-4b5d-acb9-98cde54c21c2",
+    "name": "POIPET Insider",
+    "category": "Character",
+    "description": "A faceless character in a black wool suit and Oxford shoes. Includes a pocket stance, Shh pose, Idle, Walk, Jump, and three right-hand grips with a book, phone, or briefcase. The install package includes an editable Blender rig and a Remotion component.",
+    "tags": [
+      "human",
+      "faceless",
+      "suit",
+      "rigged",
+      "animated"
+    ],
+    "createdAt": "2026-12-12T11:11:27.388Z",
+    "updatedAt": "2026-12-12T11:56:51.925Z",
+    "files": {
+      "model": "insider.glb",
+      "blend": "insider.blend",
+      "extras": "insider-companion.zip",
+      "cover": "cover.png"
+    },
+    "urls": {
+      "model": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/d6e32052-99e2-460e-8b5a-4bc827494466/bad2d059-8e18-4b5d-acb9-98cde54c21c2/poipet-insider.glb",
+      "install": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/d6e32052-99e2-460e-8b5a-4bc827494466/bad2d059-8e18-4b5d-acb9-98cde54c21c2/poipet-insider.zip?download=1",
+      "cover": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/d6e32052-99e2-460e-8b5a-4bc827494466/bad2d059-8e18-4b5d-acb9-98cde54c21c2/cover.png"
+    }
+  },
+  {
+    "id": "6af12372-e177-4865-a589-9b8afa1af8ff",
+    "revision": "a6ba55a6-9657-4433-a4d4-da333f500411",
+    "name": "Rowan — Wardrobe Mannequin",
+    "category": "Character",
+    "description": "A stylized human mannequin with side-parted hair, sculpted facial features, and blank eyes. Choose from three outfits. Each comes with an editable 17-bone Blender rig and Idle, Wave, and in-place Walk clips.",
+    "tags": [
+      "human",
+      "mannequin",
+      "rigged",
+      "animated",
+      "wardrobe"
+    ],
+    "createdAt": "2026-12-12T09:50:33.451Z",
+    "updatedAt": "2026-12-12T09:50:33.451Z",
+    "outfits": [
+      {
+        "id": "tailored-suit",
+        "name": "Tailored Suit",
+        "hasBlend": true
+      },
+      {
+        "id": "field-jacket",
+        "name": "Field Jacket",
+        "hasBlend": true
+      },
+      {
+        "id": "rust-knit",
+        "name": "Rust Knit",
+        "hasBlend": true
+      }
+    ],
+    "files": {
+      "model": "tailored-suit.glb",
+      "blend": "tailored-suit.blend",
+      "extras": "rowan-companion.zip",
+      "cover": "tailored-suit.png"
+    },
+    "urls": {
+      "model": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/6af12372-e177-4865-a589-9b8afa1af8ff/a6ba55a6-9657-4433-a4d4-da333f500411/outfits/tailored-suit/rowan-wardrobe-mannequin-tailored-suit.glb",
+      "install": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/6af12372-e177-4865-a589-9b8afa1af8ff/a6ba55a6-9657-4433-a4d4-da333f500411/outfits/tailored-suit/rowan-wardrobe-mannequin-tailored-suit.zip?download=1",
+      "cover": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/6af12372-e177-4865-a589-9b8afa1af8ff/a6ba55a6-9657-4433-a4d4-da333f500411/cover.png",
+      "outfits": {
+        "tailored-suit": {
+          "model": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/6af12372-e177-4865-a589-9b8afa1af8ff/a6ba55a6-9657-4433-a4d4-da333f500411/outfits/tailored-suit/rowan-wardrobe-mannequin-tailored-suit.glb",
+          "install": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/6af12372-e177-4865-a589-9b8afa1af8ff/a6ba55a6-9657-4433-a4d4-da333f500411/outfits/tailored-suit/rowan-wardrobe-mannequin-tailored-suit.zip?download=1"
+        },
+        "field-jacket": {
+          "model": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/6af12372-e177-4865-a589-9b8afa1af8ff/a6ba55a6-9657-4433-a4d4-da333f500411/outfits/field-jacket/rowan-wardrobe-mannequin-field-jacket.glb",
+          "install": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/6af12372-e177-4865-a589-9b8afa1af8ff/a6ba55a6-9657-4433-a4d4-da333f500411/outfits/field-jacket/rowan-wardrobe-mannequin-field-jacket.zip?download=1"
+        },
+        "rust-knit": {
+          "model": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/6af12372-e177-4865-a589-9b8afa1af8ff/a6ba55a6-9657-4433-a4d4-da333f500411/outfits/rust-knit/rowan-wardrobe-mannequin-rust-knit.glb",
+          "install": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/6af12372-e177-4865-a589-9b8afa1af8ff/a6ba55a6-9657-4433-a4d4-da333f500411/outfits/rust-knit/rowan-wardrobe-mannequin-rust-knit.zip?download=1"
+        }
+      }
+    }
+  },
+  {
+    "id": "445c7187-da05-4fe9-a80e-ad9ea9f81010",
+    "revision": "3efe69ce-bb24-482b-82cd-88408e9d8e14",
+    "name": "PIP-07 Surveyor",
+    "category": "Character",
+    "description": "A stylized field robot in mint enamel, ceramic, and orange. Includes a 15-bone Blender rig, Idle, Wave, and in-place Walk loops, plus a removable beacon and utility pack. The companion ZIP contains a Remotion composition with color, animation, and accessory controls.",
+    "tags": [
+      "robot",
+      "rigged",
+      "animated",
+      "modular",
+      "recolorable"
+    ],
+    "createdAt": "2026-12-12T09:35:13.804Z",
+    "updatedAt": "2026-12-12T09:35:13.804Z",
+    "files": {
+      "model": "surveyor.glb",
+      "blend": "surveyor.blend",
+      "extras": "surveyor-companion.zip",
+      "cover": "cover.png"
+    },
+    "urls": {
+      "model": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/445c7187-da05-4fe9-a80e-ad9ea9f81010/3efe69ce-bb24-482b-82cd-88408e9d8e14/pip-07-surveyor.glb",
+      "install": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/445c7187-da05-4fe9-a80e-ad9ea9f81010/3efe69ce-bb24-482b-82cd-88408e9d8e14/pip-07-surveyor.zip?download=1",
+      "cover": "https://3zm8ht4cqdmatjpb.public.blob.vercel-storage.com/formbank/445c7187-da05-4fe9-a80e-ad9ea9f81010/3efe69ce-bb24-482b-82cd-88408e9d8e14/cover.png"
+    }
+  }
+]

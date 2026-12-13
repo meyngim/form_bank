@@ -1,6 +1,6 @@
 import { connection } from "next/server";
 import { uploadLimit } from "@/lib/catalog";
-import { listAssets, saveAsset, UploadError } from "@/lib/storage";
+import { isReadOnly, listAssets, saveAsset, UploadError } from "@/lib/storage";
 
 export async function GET() {
   await connection();
@@ -8,6 +8,12 @@ export async function GET() {
 }
 
 export async function POST(request: Request) {
+  if (isReadOnly()) {
+    return Response.json(
+      { error: "Uploads are disabled on this read-only deployment. Upload locally and run npm run blob:sync." },
+      { status: 403 },
+    );
+  }
   if (request.headers.get("X-Asset-Library") !== "1") {
     return Response.json({ error: "Missing X-Asset-Library header." }, { status: 403 });
   }

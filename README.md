@@ -36,6 +36,28 @@ Read `GET /api/assets` to list IDs. To update an entry, include `-F 'id=ASSET_ID
 
 [Remotion ThreeCanvas setup](https://www.remotion.dev/docs/three-canvas)
 
+## Publish to Vercel & share with teammates
+
+Large 3D assets (`.glb`, cover images, and install `.zip` bundles) are hosted in **Vercel Blob**, while `data/catalog.json` stores the published metadata and CDN URLs in Git.
+
+1. In your Vercel project dashboard, go to **Storage → Create Database → Blob** and create a public Blob store.
+2. Copy `BLOB_READ_WRITE_TOKEN` into `.env.local` in the project root:
+   ```sh
+   BLOB_READ_WRITE_TOKEN=vercel_blob_rw_...
+   ```
+3. Upload local assets as usual, then sync them to Vercel Blob and update `data/catalog.json`:
+   ```sh
+   npm run blob:sync
+   ```
+4. Commit and push `data/catalog.json` so Vercel auto-deploys (and teammates who clone the repo see the published assets immediately):
+   ```sh
+   git add data/catalog.json
+   git commit -m "Sync asset catalog"
+   git push origin main
+   ```
+
+To delete old blobs left behind by updated or removed revisions after deploying, run `npm run blob:sync -- --prune`.
+
 ### Outfit variants
 
 Add an `outfits` field containing a JSON array of two to eight objects with `id` and `name` fields. Each ID is a unique lowercase slug. The first outfit uses the standard `model` and optional `blend` fields. Supply each additional GLB as `outfit.ID.model` and its optional Blender file as `outfit.ID.blend`. The cover and companion ZIP are shared. On the asset's preview, the outfit selector changes both the model and the install package.
