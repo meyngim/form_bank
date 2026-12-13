@@ -1,0 +1,27 @@
+.stage[data-studio="city-day"] { background: radial-gradient(ellipse at 50% 45%, #f0e5d1, #bdac96); }
+.stage[data-studio="city-night"] { background: radial-gradient(ellipse at 50% 45%, #526989, #202f4b); }
+.controls { display: flex; flex: 1 1 auto; flex-wrap: wrap; gap: 6px; min-width: 0; }
+.toggle { display: inline-flex; flex: 1 1 auto; padding: 3px; gap: 2px; border: 1px solid var(--line); border-radius: 8px; background: var(--raised); }
+.toggle :global(.clip-option) { display: inline-flex; align-items: center; justify-content: center; gap: 5px; padding-inline: 8px; }
+.toggle :global(.clip-option)[aria-pressed="true"] { border-color: var(--line); background: var(--surface); color: var(--accent); }
+
+.flight {
+  display: flex;
+  flex: 1 1 100%;
+  min-width: 0;
+  align-items: center;
+  gap: 8px;
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--raised);
+}
+.timeline { flex: 1 1 90px; min-width: 44px; accent-color: var(--accent); }
+.time { font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--muted); }
+.flight :global(.clip-option) { flex: 0 0 auto; padding-inline: 7px; }
+
+.controls .toggle:first-child:has(> :nth-child(5)) {
+  flex: 1 1 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
